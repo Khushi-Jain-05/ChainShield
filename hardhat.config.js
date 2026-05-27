@@ -1,4 +1,5 @@
 require("@nomicfoundation/hardhat-toolbox");
+require("dotenv").config();
 
 module.exports = {
   solidity: "0.8.0",
@@ -6,7 +7,7 @@ module.exports = {
     ganache: {
       url: "http://127.0.0.1:7545",
       accounts: {
-        mnemonic: "heavy crystal bone fit behind please black rotate basic donate opera shadow"
+        mnemonic: process.env.MNEMONIC
       }
     }
   }
