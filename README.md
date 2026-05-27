@@ -91,7 +91,7 @@ ChainShield/
 │   └── Lock.js                     # Hardhat Ignition deployment module
 │
 ├── ml/
-│   ├── model.pkl                   # ⚠️ NOT in repo (737MB) — run train_model.py to generate
+│   ├── README.md                   # Instructions for generating model.pkl locally
 │   └── train_model.py              # Script to train/retrain model
 │
 ├── network/
