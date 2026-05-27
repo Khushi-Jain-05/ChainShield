@@ -1,4 +1,9 @@
 # 🛡️ ChainShield
+
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Blockchain](https://img.shields.io/badge/Blockchain-Ethereum-purple)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 ### Blockchain-Based Distributed Network Defense Framework
 
 
