@@ -2,6 +2,8 @@
 ### Blockchain-Based Distributed Network Defense Framework
 
 
+---
+
 ## 🔍 What is ChainShield?
 
 ChainShield is a real-time network intrusion detection and automated response system that bridges **machine learning** and **blockchain technology**.
@@ -110,6 +112,9 @@ ChainShield/
 ├── reputation_system.py            # Tracks per-IP risk scores
 ├── requirements.txt                # Python dependencies
 ├── package.json                    # Node.js dependencies
+├── hardhat.config.js               # Hardhat + Ganache network config
+├── .env.example                    # Template for .env (safe to share)
+├── .gitignore                      # Files excluded from Git
 └── README.md
 ```
 
@@ -152,9 +157,17 @@ npm install
 3. Wait for the accounts screen (10 accounts × 100 ETH)
 4. Copy the **mnemonic** shown in Settings
 
-### Step 5 — Configure Hardhat
+### Step 5 — Configure Environment
 
-Open `hardhat.config.js` and paste the **current mnemonic from Ganache** into the config.
+Create a `.env` file in the project root:
+
+```
+MNEMONIC="your twelve word ganache mnemonic phrase here"
+```
+
+> ⚠️ Copy your mnemonic from **Ganache → Settings → Mnemonic**. Never share or upload this file.
+
+The `.env.example` file in the repo shows the format. `hardhat.config.js` reads the mnemonic automatically from `.env` via `process.env.MNEMONIC`.
 
 Ganache default settings:
 - RPC: `http://127.0.0.1:7545`
@@ -300,7 +313,6 @@ ChainShield is built for **educational and authorized network security testing o
 **Kailas Krsna S**
 
 **Gaurav Amin** 
-
 
 School of Computer Science and Engineering,
 RV University,
