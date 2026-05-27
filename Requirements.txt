@@ -1,0 +1,10 @@
+scapy
+flask
+web3
+scikit-learn
+joblib
+pandas
+numpy
+hashlib
+requests
+python-dotenv
