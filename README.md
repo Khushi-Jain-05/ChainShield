@@ -112,7 +112,6 @@ ChainShield/
 ├── reputation_system.py            # Tracks per-IP risk scores
 ├── requirements.txt                # Python dependencies
 ├── package.json                    # Node.js dependencies
-├── hardhat.config.js               # Hardhat + Ganache network config
 ├── .env.example                    # Template for .env (safe to share)
 ├── .gitignore                      # Files excluded from Git
 └── README.md
